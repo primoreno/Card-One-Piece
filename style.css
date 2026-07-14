@@ -1,1 +1,159 @@
-/* Add styles here */
+/* Container dos Cards */
+#container-personagens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f0dddd;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  min-height: 100vh;
+}
+
+/* Base do Card (Perspectiva 3D e Transição de Zoom) */
+.card-pirata {
+  width: 280px;
+  height: 420px;
+  perspective: 1000px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse: Zoom e Tremer */
+.card-pirata:hover {
+  transform: scale(1.05);
+  animation: tremerCartaz 0.2s infinite alternate;
+}
+
+/* Desativa o tremor quando o cartaz estiver virado de costas */
+.card-pirata.virado:hover {
+  animation: none;
+}
+
+/* Configuração dos movimentos para tremer */
+@keyframes tremerCartaz {
+  0% { transform: scale(1.05) rotate(0.5deg); }
+  100% { transform: scale(1.05) rotate(-0.5deg); }
+}
+
+/* Elemento Interno que Rotaciona */
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+/* Gatilho do Clique */
+.card-pirata.virado .card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Faces do Card (Frente e Verso) */
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  box-sizing: border-box;
+}
+
+/* --- FACE FRONTAL (O CARTAZ WANTED) --- */
+.card-front {
+  background-color: #e4d3b2;
+  border: 12px solid #dfcba3;
+  outline: 2px solid #5c4326;
+  color: #3e2712;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+/* Texto WANTED injetado pelo CSS */
+.card-front::before {
+  content: "PROCURANDO";
+  font-size: 2.2rem;
+  letter-spacing: 5px;
+  font-weight: 900;
+  color: #3e2712;
+  margin-bottom: 5px;
+  border-bottom: 2px double #3e2712;
+}
+
+.card-front img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 4px solid #3e2712;
+  filter: sepia(0.3) contrast(1.1);
+}
+
+.card-info {
+  padding: 10px 5px 0 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.card-info .nome {
+  margin: 5px 0 0 0;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  color: #bd1111;
+  letter-spacing: 1px;
+}
+
+.card-info p {
+  margin: 2px 0;
+  font-family: sans-serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #5c4326;
+}
+
+.recompensa {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #3e2712;
+  margin-top: auto;
+  letter-spacing: 1px;
+  border-top: 1px dashed #3e2712;
+  padding-top: 5px;
+}
+
+/* --- FACE TRASEIRA (VERSO DE MADEIRA) --- */
+.card-back {
+  background: radial-gradient(circle, #2b1a0c 0%, #150c05 100%);
+  border: 4px solid #dfcba3;
+  color: #f4eae1;
+  transform: rotateY(180deg);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-back h3 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  color: #dfcba3;
+  border-bottom: 2px solid #dfcba3;
+  padding-bottom: 10px;
+  width: 100%;
+  text-transform: uppercase;
+}
+
+.card-back p {
+  font-family: sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+  margin-top: 15px;
+}
