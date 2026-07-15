@@ -2,28 +2,28 @@
   {
     "nome": "Luffy",
     "alcunha": "Chapéu de Palha",
-    "recompensa": "R$ 3.000.000.000",
+    "recompensa": "$ 3.000.000.000",
     "imagem": "https://i.pinimg.com/736x/32/0d/3d/320d3df491f4e8e4617a2a3294b69c39.jpg",
     "descricao": "Capitão dos Piratas do Chapéu de Palha e busca se tornar o Rei dos Piratas."
   },
   {
     "nome": "Roronoa Zoro",
     "alcunha": "Caçador de Piratas",
-    "recompensa": "R$ 1.111.000.000",
+    "recompensa": "$ 1.111.000.000",
     "imagem": "https://upload.wikimedia.org/wikipedia/pt/6/6e/Zor%C3%A3o.png",
     "descricao": "O espadachim das três espadas e o primeiro membro a se juntar ao bando do Luffy."
   },
   {
     "nome": "Nami",
     "alcunha": "Gata Gatuna",
-    "recompensa": "R$ 366.000.000",
+    "recompensa": "$ 366.000.000",
     "imagem": "https://wallpapers.com/images/high/one-piece-namiwith-clima-tact-mnctbyuebn6ks2yr.jpg",
     "descricao": "A navegadora genial do bando, especialista em cartografia, clima e tesouros."
   },
   {
     "nome": "Vinsmoke Sanji",
     "alcunha": "Perna Negra",
-    "recompensa": "R$ 1.032.000.000",
+    "recompensa": "$ 1.032.000.000",
     "imagem": "https://i.pinimg.com/736x/bb/d7/0b/bbd70ba3d2cc36431ab8d98dc1e3d1a8.jpg",
     "descricao": "O cozinheiro do navio que luta usando apenas as pernas para proteger suas mãos culinárias."
   }
